@@ -48,6 +48,20 @@ The Mac version of VTR-PON3 is not part of VidDeck and is not included here.
 Windows 版のみ開発しています。ソースは `windows` にあります。VTR-PON3 の Mac 版は
 VidDeck に含まれず、このリポジトリにも入れていません。
 
+## Endurance tests / 耐久テスト
+
+VidDeck has been endurance-tested in a redundant (primary / secondary)
+setup with the following continuous playback:
+
+- 10 MP4 video files played continuously for 3 days
+- A 2-hour MP4 video file played continuously
+
+二重化（プライマリー／セカンダリー）の構成で、次の連続再生による
+アプリケーションの耐久テストを実施済みです。
+
+- MP4 のビデオデータ 10 個を、3 日間連続再生
+- 2 時間の MP4 のビデオデータを連続再生
+
 ## Download / ダウンロード
 
 This repository holds the source code of the distributed build (the
