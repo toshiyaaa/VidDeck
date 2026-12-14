@@ -62,6 +62,12 @@ setup with the following continuous playback:
 - MP4 のビデオデータ 10 個を、3 日間連続再生
 - 2 時間の MP4 のビデオデータを連続再生
 
+## Stream Deck
+
+Stream Deck control (USB) has been verified on real hardware.
+
+Stream Deck（USB）での操作は、実機で動作を確認済みです。
+
 ## Download / ダウンロード
 
 This repository holds the source code of the distributed build (the
